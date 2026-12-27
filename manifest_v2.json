@@ -7,8 +7,7 @@
     "preview": [
       "media/cover.png",
       "media/01_表盘_主界面.png",
-      "media/03_表盘_静息日.png",
-      "media/icon.png"
+      "media/03_表盘_静息日.png"
     ],
     "icon": "media/icon.png",
     "cover": "media/cover.png",
