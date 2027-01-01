@@ -6,8 +6,12 @@
     "description": "Zate Pro · 小米手环Pro 专属绿色棋盘格表盘。墨绿棋盘格铺底，荧光青柠大号时间一眼可读；步数、卡路里、心率、压力、睡眠、站立、湿度、电量八项数据同屏显示。六个图标全部由真实数据逐帧驱动：步数点环、湿度点环逐格点亮，卡路里 / 睡眠 / 站立三个进度环的旋钮实时转动，压力条与三角指针随压力升降。圆角、配色与比例按原版逐像素校准，抬手就是那一格绿",
     "preview": [
       "media/cover.png",
-      "media/01_表盘_主界面.png",
-      "media/03_表盘_静息日.png"
+      "media/03_表盘_静息日.png",
+      "media/ZatePro_白.png",
+      "media/ZatePro_黑.png",
+      "media/ZatePro_蓝.webp",
+      "media/ZatePro_紫.webp",
+      "media/六色合一_六个样式.webp"
     ],
     "icon": "media/icon.png",
     "cover": "media/cover.png",
@@ -21,14 +25,14 @@
   "links": [],
   "downloads": {
     "xmb10p": {
-      "version": "1.0.3",
-      "file_name": "downloads/绿色棋盘格_小米手环10Pro.bin",
-      "versionCode": 65539
+      "version": "2.0.0",
+      "file_name": "downloads/ZatePro_xmb10p_1.2.0_六色合一.bin",
+      "versionCode": 131072
     },
     "xmb9p": {
-      "version": "1.0.3",
-      "file_name": "downloads/绿色棋盘格_小米手环10Pro.bin",
-      "versionCode": 65539
+      "version": "2.0.0",
+      "file_name": "downloads/ZatePro_xmb10p_1.2.0_六色合一.bin",
+      "versionCode": 131072
     }
   },
   "ext": {}
